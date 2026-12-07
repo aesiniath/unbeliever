@@ -52,11 +52,11 @@ library
     , containers
     , core-text >=0.3.8
     , hashable >=1.2
-    , hourglass
     , prettyprinter >=1.6.2
     , scientific
     , text
     , time
+    , time-hourglass
     , unordered-containers
     , uuid
     , vector

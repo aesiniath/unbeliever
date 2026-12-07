@@ -66,7 +66,6 @@ library
     , fsnotify
     , githash
     , hashable >=1.2
-    , hourglass
     , mtl
     , prettyprinter >=1.6.2
     , process
@@ -76,6 +75,7 @@ library
     , terminal-size
     , text
     , text-short
+    , time-hourglass
     , transformers
     , typed-process
     , unix
