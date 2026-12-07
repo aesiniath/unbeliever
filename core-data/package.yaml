@@ -28,11 +28,11 @@ dependencies:
  - bytestring
  - containers
  - hashable >= 1.2
- - hourglass
  - prettyprinter >= 1.6.2
  - scientific
  - text
  - time
+ - time-hourglass
  - unordered-containers
  - uuid
  - vector

@@ -8,7 +8,8 @@ packages:
  - ./core-webserver-servant
  - ./core-webserver-warp
  - .
-extra-deps: []
+extra-deps:
+ - time-hourglass-0.3.0
 
 ghc-options:
   HsOpenSSL: -optc=-Wno-incompatible-pointer-types
